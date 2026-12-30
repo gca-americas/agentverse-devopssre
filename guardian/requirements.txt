@@ -29,7 +29,7 @@ fastuuid==0.14.0
 filelock==4.1.2
 frozenlist==1.8.0
 fsspec==2026.9.0
-google-adk==1.28.1
+google-adk==2.5.0
 google-api-core==2.30.3
 google-api-python-client==2.201.0
 google-auth-httplib2==0.4.4
