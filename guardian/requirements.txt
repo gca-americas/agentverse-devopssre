@@ -95,7 +95,7 @@ packaging==26.3
 propcache==0.5.4
 proto-plus==1.28.2
 protobuf==5.29.5
-pyarrow==26.0.0
+pyarrow==26.0.1
 pyasn1==0.6.4
 pyasn1_modules==0.4.2
 pycparser==3.11
